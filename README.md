@@ -35,8 +35,6 @@ As a technical SEO specialist with over 11 years of experience, I am committed t
 
 Website: onlinekhadamate.com
 
-Twitter (X): Follow us for the latest technical SEO insights.
-
 Support: For direct inquiries, please contact us via our website channels.
 
 Built with passion by the Online Khadamate Team.
